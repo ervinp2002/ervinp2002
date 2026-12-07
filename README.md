@@ -1,4 +1,4 @@
-- 👋  Hi, I’m Ervin Pangilinan! I'm interested in data science and machine learning!
+- 👋  Hi, I’m Ervin Pangilinan!
 - 📫  You can reach me at eepang1@gmail.com
 
 <!---
